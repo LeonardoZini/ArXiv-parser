@@ -1,0 +1,11 @@
+topic:
+  dlm: "diffusion &5& language"
+  svg: "svg || scalable vector graphics"
+  super-resolution: "super-resolution || super resolution"
+  scaling laws: "scaling laws || scaling law"
+
+authors:
+  - "Kaiming He"
+  - "Jinwoo Kim"
+  - "Volodymyr Kuleshov"
+  - "Subham Sekhar Sahoo"

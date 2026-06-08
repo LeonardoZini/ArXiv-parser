@@ -1,0 +1,7 @@
+.env.newsletter
+summary/*
+relevant_papers/*
+newsletters/*
+systemd
+systemd/*
+*.pyc
