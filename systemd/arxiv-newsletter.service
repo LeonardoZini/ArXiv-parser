@@ -1,0 +1,13 @@
+[Unit]
+Description=Run the arXiv newsletter pipeline
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=</path/to/project>
+ExecStart=/bin/sh -c '${PYTHON_BIN:-/usr/bin/python3} </path/to/project>/daily_newsletter_daemon.py'
+EnvironmentFile=-</path/to/project>/.env.newsletter
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the arXiv newsletter pipeline every day at 08:00
+
+[Timer]
+OnCalendar=*-*-* 08:00:00
+Persistent=true
+Unit=arxiv-newsletter.service
+
+[Install]
+WantedBy=timers.target

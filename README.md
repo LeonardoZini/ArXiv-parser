@@ -242,6 +242,14 @@ The project uses a user service and timer:
 
 The timer runs every day at `08:00`.
 
+Before installing the service, open `systemd/arxiv-newsletter.service` and replace:
+
+```text
+</path/to/project>
+```
+
+with the absolute path of your local project folder.
+
 ### Install the user timer
 
 Recommended:
